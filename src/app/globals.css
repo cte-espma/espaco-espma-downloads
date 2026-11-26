@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    color: #1e293b;
+    background-color: #f4f7fb;
+    background-image:
+      radial-gradient(ellipse 75% 42% at 50% -10%, rgba(56, 189, 248, 0.13), transparent 70%),
+      radial-gradient(circle 580px at 94% 34%, rgba(2, 132, 199, 0.07), transparent 68%),
+      radial-gradient(circle 520px at 6% 86%, rgba(26, 77, 161, 0.06), transparent 62%),
+      linear-gradient(180deg, #f8fafc 0%, #edf3f9 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+}
+
+.institutional-stripe {
+  background: linear-gradient(
+    90deg,
+    #0284c7 0%,
+    #1a4da1 45%,
+    #e11d48 72%,
+    #d97706 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
