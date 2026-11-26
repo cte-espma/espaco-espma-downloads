@@ -4,6 +4,22 @@ export const SITE_URL = `https://cte-espma.github.io${BASE_PATH}`;
 
 export const WEB_APP_URL = "https://espacoespma.saude.ma.gov.br/";
 
+export const ESP_PORTAL_URL = "https://esp.saude.ma.gov.br/";
+
+export const CAMPUS_VIRTUAL_URL = "https://escola.saude.ma.gov.br/";
+
+export const SES_PORTAL_URL = "https://saude.ma.gov.br/";
+
+export const INSTITUTIONAL_CONTACT = {
+  hours: "Segunda a sexta, das 8h às 17h",
+  email: "espma@saude.ma.gov.br",
+  addressLine1: "Rua da Estrela, 387 - Centro Histórico",
+  addressLine2: "São Luís - MA, CEP: 65010-200",
+  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    "Rua da Estrela, 387, Centro Histórico, São Luís - MA, 65010-200",
+  )}`,
+} as const;
+
 export const APK_DOWNLOAD_URL =
   "https://github.com/cte-espma/espaco-espma-downloads/releases/download/v1.0.0/application-6379975c-32f9-498d-8f32-877ffd97e861.apk";
 
@@ -24,5 +40,5 @@ export const ASSETS = {
   logo: withBasePath("/assets/logo.png"),
   preview: withBasePath("/assets/preview.jpg"),
   devices: withBasePath("/assets/pc_celular.png.png"),
-  footerLogos: withBasePath("/assets/rodape.png"),
+  footerLogos: withBasePath("/assets/rodape_branco.png"),
 } as const;

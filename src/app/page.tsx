@@ -9,13 +9,18 @@ import { MultiplatformSection } from "@/components/MultiplatformSection";
 export default function HomePage() {
   return (
     <MotionProvider>
-      <div className="mx-auto flex min-h-screen w-full max-w-[1200px] flex-col gap-12 px-4 pb-10 pt-5 sm:gap-16 sm:px-6">
+      <div className="flex min-h-screen flex-col">
         <Header />
 
-        <main className="flex flex-col gap-16 sm:gap-20" role="main">
+        <main
+          id="conteudo"
+          className="mx-auto flex w-full max-w-[1200px] flex-1 flex-col gap-16 px-4 pb-16 pt-10 sm:gap-20 sm:px-6 sm:pb-20 sm:pt-14"
+        >
           <HeroSection />
           <FeaturesSection />
-          <MultiplatformSection />
+          <div id="multiplataforma" className="scroll-mt-24">
+            <MultiplatformSection />
+          </div>
           <AndroidGuideSection />
         </main>
 
